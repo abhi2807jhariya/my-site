@@ -208,6 +208,10 @@ nav a.active,
   stroke-width: 1.8;
   flex: 0 0 auto;
 }
+.btn i {
+  font-size: 16px;
+  flex: 0 0 auto;
+}
 .btn:hover {
   transform: translateY(-2px);
 }
@@ -248,6 +252,9 @@ nav a.active,
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.6;
+}
+.socials i {
+  font-size: 15px;
 }
 .hero-photo {
   display: flex;

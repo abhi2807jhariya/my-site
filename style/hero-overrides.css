@@ -28,6 +28,76 @@
   .contact-card-heading h3{font-size:20px}
   .contact-card-heading p{font-size:12px}
 }
+
+/* Final orbit positions: keep every technology badge separated. */
+.tech-html{transform:translate(-50%,-50%) translate(0,-210px) rotate(-8deg)}
+.tech-css{transform:translate(-50%,-50%) translate(135px,-160px) rotate(10deg)}
+.tech-next{transform:translate(-50%,-50%) translate(205px,-72px) rotate(13deg)}
+.tech-tailwind{transform:translate(-50%,-50%) translate(205px,72px) rotate(18deg)}
+.tech-bootstrap{transform:translate(-50%,-50%) translate(135px,160px) rotate(14deg)}
+.tech-nest{transform:translate(-50%,-50%) translate(0,210px) rotate(-12deg)}
+.tech-mysql{transform:translate(-50%,-50%) translate(-135px,160px) rotate(-8deg)}
+.tech-js{transform:translate(-50%,-50%) translate(-205px,72px) rotate(-18deg)}
+.tech-github{transform:translate(-50%,-50%) translate(-205px,-72px) rotate(-16deg)}
+@media (max-width:760px){
+  .tech-html{transform:translate(-50%,-50%) translate(0,-145px) rotate(-8deg)}
+  .tech-css{transform:translate(-50%,-50%) translate(95px,-112px) rotate(10deg)}
+  .tech-next{transform:translate(-50%,-50%) translate(142px,-50px) rotate(13deg)}
+  .tech-tailwind{transform:translate(-50%,-50%) translate(142px,50px) rotate(18deg)}
+  .tech-bootstrap{transform:translate(-50%,-50%) translate(95px,112px) rotate(14deg)}
+  .tech-nest{transform:translate(-50%,-50%) translate(0,145px) rotate(-12deg)}
+  .tech-mysql{transform:translate(-50%,-50%) translate(-95px,112px) rotate(-8deg)}
+  .tech-js{transform:translate(-50%,-50%) translate(-142px,50px) rotate(-18deg)}
+  .tech-github{transform:translate(-50%,-50%) translate(-142px,-50px) rotate(-16deg)}
+}
+
+/* Final orbit positions: keep every technology badge separated. */
+.tech-html{transform:translate(-50%,-50%) translate(0,-210px) rotate(-8deg)}
+.tech-css{transform:translate(-50%,-50%) translate(135px,-160px) rotate(10deg)}
+.tech-next{transform:translate(-50%,-50%) translate(205px,-72px) rotate(13deg)}
+.tech-tailwind{transform:translate(-50%,-50%) translate(205px,72px) rotate(18deg)}
+.tech-bootstrap{transform:translate(-50%,-50%) translate(135px,160px) rotate(14deg)}
+.tech-nest{transform:translate(-50%,-50%) translate(0,210px) rotate(-12deg)}
+.tech-mysql{transform:translate(-50%,-50%) translate(-135px,160px) rotate(-8deg)}
+.tech-js{transform:translate(-50%,-50%) translate(-205px,72px) rotate(-18deg)}
+.tech-github{transform:translate(-50%,-50%) translate(-205px,-72px) rotate(-16deg)}
+@media (max-width:760px){
+  .tech-html{transform:translate(-50%,-50%) translate(0,-145px) rotate(-8deg)}
+  .tech-css{transform:translate(-50%,-50%) translate(95px,-112px) rotate(10deg)}
+  .tech-next{transform:translate(-50%,-50%) translate(142px,-50px) rotate(13deg)}
+  .tech-tailwind{transform:translate(-50%,-50%) translate(142px,50px) rotate(18deg)}
+  .tech-bootstrap{transform:translate(-50%,-50%) translate(95px,112px) rotate(14deg)}
+  .tech-nest{transform:translate(-50%,-50%) translate(0,145px) rotate(-12deg)}
+  .tech-mysql{transform:translate(-50%,-50%) translate(-95px,112px) rotate(-8deg)}
+  .tech-js{transform:translate(-50%,-50%) translate(-142px,50px) rotate(-18deg)}
+  .tech-github{transform:translate(-50%,-50%) translate(-142px,-50px) rotate(-16deg)}
+}
+
+/* Orbit tech stack */
+.tech-badge i{font-size:25px;line-height:1}
+.tech-badge img{width:30px;height:30px;object-fit:contain;display:block}
+.tech-html{transform:translate(-50%,-50%) translate(0,-210px) rotate(-8deg);color:#e34f26}
+.tech-css{transform:translate(-50%,-50%) translate(135px,-160px) rotate(10deg);color:#1572b6}
+.tech-next{transform:translate(-50%,-50%) translate(205px,-72px) rotate(13deg);color:#fff;font-family:Arial,sans-serif;font-size:27px}
+.tech-tailwind{transform:translate(-50%,-50%) translate(205px,72px) rotate(18deg);color:#38bdf8;font-size:14px;font-weight:900;letter-spacing:-.06em}
+.tech-bootstrap{transform:translate(-50%,-50%) translate(135px,160px) rotate(14deg);color:#7952b3}
+.tech-nest{transform:translate(-50%,-50%) translate(0,210px) rotate(-12deg);color:#e0234e;font-size:10px;font-weight:900;letter-spacing:-.08em}
+.tech-mysql{transform:translate(-50%,-50%) translate(-135px,160px) rotate(-8deg);color:#00758f}
+.tech-js{transform:translate(-50%,-50%) translate(-205px,72px) rotate(-18deg);color:#111;background:linear-gradient(145deg,#f7df1e,#b9a900);border-color:#f7df1e80}
+.tech-github{transform:translate(-50%,-50%) translate(-205px,-72px) rotate(-16deg);color:#f0f6fc}
+@media (max-width:760px){
+  .tech-badge i{font-size:20px}
+  .tech-badge img{width:24px;height:24px}
+  .tech-html{transform:translate(-50%,-50%) translate(0,-145px) rotate(-8deg)}
+  .tech-css{transform:translate(-50%,-50%) translate(95px,-112px) rotate(10deg)}
+  .tech-next{transform:translate(-50%,-50%) translate(142px,-50px) rotate(13deg);font-size:23px}
+  .tech-tailwind{transform:translate(-50%,-50%) translate(142px,50px) rotate(18deg);font-size:11px}
+  .tech-bootstrap{transform:translate(-50%,-50%) translate(95px,112px) rotate(14deg)}
+  .tech-nest{transform:translate(-50%,-50%) translate(0,145px) rotate(-12deg);font-size:8px}
+  .tech-mysql{transform:translate(-50%,-50%) translate(-95px,112px) rotate(-8deg)}
+  .tech-js{transform:translate(-50%,-50%) translate(-142px,50px) rotate(-18deg)}
+  .tech-github{transform:translate(-50%,-50%) translate(-142px,-50px) rotate(-16deg)}
+}
 @media (min-width: 761px){
   .hero h1{font-size:clamp(42px,5.2vw,64px)}
   .hero-copy{font-size:15px;line-height:1.8}
@@ -42,15 +112,15 @@
   .photo-frame img{width:100%;max-width:none;height:100%;aspect-ratio:1;object-fit:cover;object-position:50% 10%;border-radius:50%;transform:none}
   .orbit-item{position:absolute;inset:0;z-index:3;transform-origin:50% 50%;animation:tech-orbit 24s linear infinite}
   .orbit-item .tech-badge{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:54px;height:54px;border:1px solid #4de8e088;border-radius:14px;background:linear-gradient(145deg,#163e45dd,#061f25ee);box-shadow:0 10px 25px #00191dcc,0 0 18px #20d8cf33;color:#e9ffff;font-size:25px;font-weight:800}
-  .tech-next{transform:translate(-50%,-50%) translate(-175px,-150px) rotate(-14deg);font-family:Arial,sans-serif;font-size:27px}
+  .tech-next{transform:translate(-50%,-50%) translate(205px,-72px) rotate(13deg);font-family:Arial,sans-serif;font-size:27px}
   .tech-react{transform:translate(-50%,-50%) translate(155px,-165px) rotate(13deg);color:#26f5ff;font-size:32px}
-  .tech-js{transform:translate(-50%,-50%) translate(205px,0) rotate(14deg);color:#071b1d;background:linear-gradient(145deg,#eaff31,#9ba900);border-color:#eaff3180;font-family:Arial,sans-serif;font-size:21px;border-radius:13px}
-  .tech-github{transform:translate(-50%,-50%) translate(150px,155px) rotate(13deg)}
+  .tech-js{transform:translate(-50%,-50%) translate(-205px,72px) rotate(-18deg);color:#071b1d;background:linear-gradient(145deg,#eaff31,#9ba900);border-color:#eaff3180;font-family:Arial,sans-serif;font-size:21px;border-radius:13px}
+  .tech-github{transform:translate(-50%,-50%) translate(-205px,-72px) rotate(-16deg)}
   .tech-github svg{width:28px;height:28px;fill:none;stroke:#ecffff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
   .tech-figma{transform:translate(-50%,-50%) translate(-175px,135px) rotate(-20deg);display:grid;grid-template-columns:repeat(2,11px);grid-template-rows:repeat(3,11px);gap:0;width:55px;height:55px;padding:13px;background:linear-gradient(145deg,#4750b9,#172a80)}
   .tech-figma b{width:11px;height:11px;border-radius:6px 0 0 6px}
   .tech-figma b:nth-child(1){background:#f24e1e}.tech-figma b:nth-child(2){background:#ff7262;border-radius:0 6px 6px 0}.tech-figma b:nth-child(3){background:#a259ff}.tech-figma b:nth-child(4){background:#1abcfe;border-radius:50%}.tech-figma b:nth-child(5){background:#0acf83;border-radius:50% 0 0 50%}
-  .tech-tailwind{transform:translate(-50%,-50%) translate(-210px,0) rotate(-28deg);color:#2ce6ef;background:linear-gradient(145deg,#143d53,#06232e);font-size:37px;font-weight:500}
+  .tech-tailwind{transform:translate(-50%,-50%) translate(205px,72px) rotate(18deg);color:#2ce6ef;background:linear-gradient(145deg,#143d53,#06232e);font-size:37px;font-weight:500}
   @keyframes tech-orbit{to{transform:rotate(360deg)}}
 }
 @media (max-width:760px){
@@ -64,14 +134,14 @@
   .photo-frame img{width:100%;max-width:none;height:100%;aspect-ratio:1;object-fit:cover;object-position:50% 10%;border-radius:50%;transform:none}
   .orbit-ring-main{border-width:3px}
   .orbit-item .tech-badge{width:44px;height:44px;border-radius:12px;font-size:21px}
-  .tech-next{transform:translate(-50%,-50%) translate(-140px,-112px) rotate(-14deg);font-family:Arial,sans-serif;font-size:23px}
+  .tech-next{transform:translate(-50%,-50%) translate(142px,-50px) rotate(13deg);font-family:Arial,sans-serif;font-size:23px}
   .tech-react{transform:translate(-50%,-50%) translate(125px,-125px) rotate(13deg);color:#26f5ff;font-size:26px}
-  .tech-js{transform:translate(-50%,-50%) translate(158px,0) rotate(14deg);color:#071b1d;background:linear-gradient(145deg,#eaff31,#9ba900);border-color:#eaff3180;font-family:Arial,sans-serif;font-size:17px}
-  .tech-github{transform:translate(-50%,-50%) translate(115px,120px) rotate(13deg)}
+  .tech-js{transform:translate(-50%,-50%) translate(-142px,50px) rotate(-18deg);color:#071b1d;background:linear-gradient(145deg,#eaff31,#9ba900);border-color:#eaff3180;font-family:Arial,sans-serif;font-size:17px}
+  .tech-github{transform:translate(-50%,-50%) translate(-142px,-50px) rotate(-16deg)}
   .tech-github svg{width:23px;height:23px;fill:none;stroke:#ecffff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
   .tech-figma{transform:translate(-50%,-50%) translate(-140px,105px) rotate(-20deg);display:grid;grid-template-columns:repeat(2,9px);grid-template-rows:repeat(3,9px);gap:0;width:45px;height:45px;padding:10px;background:linear-gradient(145deg,#4750b9,#172a80)}
   .tech-figma b{width:9px;height:9px;border-radius:5px 0 0 5px}.tech-figma b:nth-child(1){background:#f24e1e}.tech-figma b:nth-child(2){background:#ff7262;border-radius:0 5px 5px 0}.tech-figma b:nth-child(3){background:#a259ff}.tech-figma b:nth-child(4){background:#1abcfe;border-radius:50%}.tech-figma b:nth-child(5){background:#0acf83;border-radius:50% 0 0 50%}
-  .tech-tailwind{transform:translate(-50%,-50%) translate(-155px,0) rotate(-28deg);color:#2ce6ef;background:linear-gradient(145deg,#143d53,#06232e);font-size:29px;font-weight:500}
+  .tech-tailwind{transform:translate(-50%,-50%) translate(142px,50px) rotate(18deg);color:#2ce6ef;background:linear-gradient(145deg,#143d53,#06232e);font-size:29px;font-weight:500}
 }
 
 .skill-marquee{
