@@ -58,6 +58,23 @@
   .hero-orbit {
     width: min(100%, 340px);
   }
+  .hero h1 {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  .typewrite {
+    display: block;
+    max-width: 100%;
+    min-height: 2.15em;
+    white-space: normal;
+    line-height: 1.05;
+    overflow-wrap: anywhere;
+  }
+  .hero-copy {
+    max-width: 100%;
+    margin-right: 0;
+    overflow-wrap: break-word;
+  }
 }
 @media (min-width: 761px) and (max-width: 1000px) {
   .contact-section h2 {
