@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abhi2807jhariya.github.io/Portfolio/sitemap.xml
+Sitemap: https://abhi2807jhariya.github.io/my-site/sitemap.xml
