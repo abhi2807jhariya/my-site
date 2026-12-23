@@ -9,6 +9,10 @@
 @keyframes tech-orbit{to{transform:rotate(360deg)}}
 @media (max-width:760px){
   .hero > .wrap{width:calc(100% - 32px)}
+  .hero{padding-top:92px;overflow-x:clip}
+  .hero-grid{min-width:0}
+  .hero-photo{min-width:0}
+  .hero-orbit{width:min(100%,340px)}
 }
 @media (min-width:761px) and (max-width:1000px){
   .contact-section h2{white-space:normal;font-size:clamp(36px,5vw,48px)}
@@ -30,6 +34,7 @@
 }
 
 /* Final orbit positions: keep every technology badge separated. */
+html,body{max-width:100%;overflow-x:hidden}
 .tech-html{transform:translate(-50%,-50%) translate(0,-210px) rotate(-8deg)}
 .tech-css{transform:translate(-50%,-50%) translate(135px,-160px) rotate(10deg)}
 .tech-next{transform:translate(-50%,-50%) translate(205px,-72px) rotate(13deg)}
