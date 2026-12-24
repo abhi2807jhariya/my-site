@@ -126,6 +126,185 @@
   }
 }
 
+@media (max-width: 760px) {
+  .hero h1 {
+    font-size: clamp(30px, 8.5vw, 38px);
+  }
+  .typewrite {
+    min-height: 1.1em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+  }
+}
+
+/* Final equal-spacing orbit layout: ten badges, one shared circle. */
+.tech-html { transform: translate(-50%, -50%) translate(0, -210px) rotate(-8deg); }
+.tech-css { transform: translate(-50%, -50%) translate(124px, -170px) rotate(10deg); }
+.tech-next { transform: translate(-50%, -50%) translate(200px, -65px) rotate(13deg); }
+.tech-tailwind { transform: translate(-50%, -50%) translate(200px, 65px) rotate(18deg); }
+.tech-bootstrap { transform: translate(-50%, -50%) translate(124px, 170px) rotate(14deg); }
+.tech-nest { transform: translate(-50%, -50%) translate(0, 210px) rotate(-12deg); }
+.tech-mysql { transform: translate(-50%, -50%) translate(-124px, 170px) rotate(-8deg); }
+.tech-figma { transform: translate(-50%, -50%) translate(-200px, 65px) rotate(-20deg); }
+.tech-js { transform: translate(-50%, -50%) translate(-200px, -65px) rotate(-18deg); }
+.tech-github { transform: translate(-50%, -50%) translate(-124px, -170px) rotate(-16deg); }
+
+@media (max-width: 760px) {
+  .tech-html { transform: translate(-50%, -50%) translate(0, -145px) rotate(-8deg); }
+  .tech-css { transform: translate(-50%, -50%) translate(85px, -117px) rotate(10deg); }
+  .tech-next { transform: translate(-50%, -50%) translate(138px, -45px) rotate(13deg); }
+  .tech-tailwind { transform: translate(-50%, -50%) translate(138px, 45px) rotate(18deg); }
+  .tech-bootstrap { transform: translate(-50%, -50%) translate(85px, 117px) rotate(14deg); }
+  .tech-nest { transform: translate(-50%, -50%) translate(0, 145px) rotate(-12deg); }
+  .tech-mysql { transform: translate(-50%, -50%) translate(-85px, 117px) rotate(-8deg); }
+  .tech-figma { transform: translate(-50%, -50%) translate(-138px, 45px) rotate(-20deg); }
+  .tech-js { transform: translate(-50%, -50%) translate(-138px, -45px) rotate(-18deg); }
+  .tech-github { transform: translate(-50%, -50%) translate(-85px, -117px) rotate(-16deg); }
+}
+
+@media (max-width: 760px) {
+  .hero h1 {
+    font-size: clamp(30px, 8.5vw, 38px);
+  }
+  .typewrite {
+    min-height: 1.1em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+  }
+}
+
+/* Final equal-spacing orbit layout: ten badges, one shared circle. */
+.tech-html {
+  transform: translate(-50%, -50%) translate(0, -210px) rotate(-8deg);
+}
+.tech-css {
+  transform: translate(-50%, -50%) translate(124px, -170px) rotate(10deg);
+}
+.tech-next {
+  transform: translate(-50%, -50%) translate(200px, -65px) rotate(13deg);
+}
+.tech-tailwind {
+  transform: translate(-50%, -50%) translate(200px, 65px) rotate(18deg);
+}
+.tech-bootstrap {
+  transform: translate(-50%, -50%) translate(124px, 170px) rotate(14deg);
+}
+.tech-nest {
+  transform: translate(-50%, -50%) translate(0, 210px) rotate(-12deg);
+}
+.tech-mysql {
+  transform: translate(-50%, -50%) translate(-124px, 170px) rotate(-8deg);
+}
+.tech-figma {
+  transform: translate(-50%, -50%) translate(-200px, 65px) rotate(-20deg);
+}
+.tech-js {
+  transform: translate(-50%, -50%) translate(-200px, -65px) rotate(-18deg);
+}
+.tech-github {
+  transform: translate(-50%, -50%) translate(-124px, -170px) rotate(-16deg);
+}
+
+@media (max-width: 760px) {
+  .tech-html {
+    transform: translate(-50%, -50%) translate(0, -145px) rotate(-8deg);
+  }
+  .tech-css {
+    transform: translate(-50%, -50%) translate(85px, -117px) rotate(10deg);
+  }
+  .tech-next {
+    transform: translate(-50%, -50%) translate(138px, -45px) rotate(13deg);
+  }
+  .tech-tailwind {
+    transform: translate(-50%, -50%) translate(138px, 45px) rotate(18deg);
+  }
+  .tech-bootstrap {
+    transform: translate(-50%, -50%) translate(85px, 117px) rotate(14deg);
+  }
+  .tech-nest {
+    transform: translate(-50%, -50%) translate(0, 145px) rotate(-12deg);
+  }
+  .tech-mysql {
+    transform: translate(-50%, -50%) translate(-85px, 117px) rotate(-8deg);
+  }
+  .tech-figma {
+    transform: translate(-50%, -50%) translate(-138px, 45px) rotate(-20deg);
+  }
+  .tech-js {
+    transform: translate(-50%, -50%) translate(-138px, -45px) rotate(-18deg);
+  }
+  .tech-github {
+    transform: translate(-50%, -50%) translate(-85px, -117px) rotate(-16deg);
+  }
+}
+
+/* Keep all ten technology badges on equal 36-degree intervals. */
+.tech-html {
+  transform: translate(-50%, -50%) translate(0, -210px) rotate(-8deg);
+}
+.tech-css {
+  transform: translate(-50%, -50%) translate(124px, -170px) rotate(10deg);
+}
+.tech-next {
+  transform: translate(-50%, -50%) translate(200px, -65px) rotate(13deg);
+}
+.tech-tailwind {
+  transform: translate(-50%, -50%) translate(200px, 65px) rotate(18deg);
+}
+.tech-bootstrap {
+  transform: translate(-50%, -50%) translate(124px, 170px) rotate(14deg);
+}
+.tech-nest {
+  transform: translate(-50%, -50%) translate(0, 210px) rotate(-12deg);
+}
+.tech-mysql {
+  transform: translate(-50%, -50%) translate(-124px, 170px) rotate(-8deg);
+}
+.tech-figma {
+  transform: translate(-50%, -50%) translate(-200px, 65px) rotate(-20deg);
+}
+.tech-js {
+  transform: translate(-50%, -50%) translate(-200px, -65px) rotate(-18deg);
+}
+.tech-github {
+  transform: translate(-50%, -50%) translate(-124px, -170px) rotate(-16deg);
+}
+
+@media (max-width: 760px) {
+  .tech-html {
+    transform: translate(-50%, -50%) translate(0, -145px) rotate(-8deg);
+  }
+  .tech-css {
+    transform: translate(-50%, -50%) translate(85px, -117px) rotate(10deg);
+  }
+  .tech-next {
+    transform: translate(-50%, -50%) translate(138px, -45px) rotate(13deg);
+  }
+  .tech-tailwind {
+    transform: translate(-50%, -50%) translate(138px, 45px) rotate(18deg);
+  }
+  .tech-bootstrap {
+    transform: translate(-50%, -50%) translate(85px, 117px) rotate(14deg);
+  }
+  .tech-nest {
+    transform: translate(-50%, -50%) translate(0, 145px) rotate(-12deg);
+  }
+  .tech-mysql {
+    transform: translate(-50%, -50%) translate(-85px, 117px) rotate(-8deg);
+  }
+  .tech-figma {
+    transform: translate(-50%, -50%) translate(-138px, 45px) rotate(-20deg);
+  }
+  .tech-js {
+    transform: translate(-50%, -50%) translate(-138px, -45px) rotate(-18deg);
+  }
+  .tech-github {
+    transform: translate(-50%, -50%) translate(-85px, -117px) rotate(-16deg);
+  }
+}
+
 /* Final orbit positions: keep every technology badge separated. */
 html,
 body {
@@ -528,7 +707,13 @@ body {
     padding-bottom: 0;
   }
   .hero h1 {
-    font-size: 44px;
+    font-size: clamp(30px, 8.5vw, 38px);
+  }
+  .typewrite {
+    min-height: 1.1em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
   }
   .hero-orbit {
     position: relative;
@@ -1150,4 +1335,29 @@ a.contact-detail:hover {
   .contact-card-heading p {
     font-size: 12px;
   }
+}
+
+/* Final equal-spacing orbit layout: ten badges, one shared circle. */
+.tech-html { transform: translate(-50%, -50%) translate(0, -210px) rotate(-8deg); }
+.tech-css { transform: translate(-50%, -50%) translate(124px, -170px) rotate(10deg); }
+.tech-next { transform: translate(-50%, -50%) translate(200px, -65px) rotate(13deg); }
+.tech-tailwind { transform: translate(-50%, -50%) translate(200px, 65px) rotate(18deg); }
+.tech-bootstrap { transform: translate(-50%, -50%) translate(124px, 170px) rotate(14deg); }
+.tech-nest { transform: translate(-50%, -50%) translate(0, 210px) rotate(-12deg); }
+.tech-mysql { transform: translate(-50%, -50%) translate(-124px, 170px) rotate(-8deg); }
+.tech-figma { transform: translate(-50%, -50%) translate(-200px, 65px) rotate(-20deg); }
+.tech-js { transform: translate(-50%, -50%) translate(-200px, -65px) rotate(-18deg); }
+.tech-github { transform: translate(-50%, -50%) translate(-124px, -170px) rotate(-16deg); }
+
+@media (max-width: 760px) {
+  .tech-html { transform: translate(-50%, -50%) translate(0, -145px) rotate(-8deg); }
+  .tech-css { transform: translate(-50%, -50%) translate(85px, -117px) rotate(10deg); }
+  .tech-next { transform: translate(-50%, -50%) translate(138px, -45px) rotate(13deg); }
+  .tech-tailwind { transform: translate(-50%, -50%) translate(138px, 45px) rotate(18deg); }
+  .tech-bootstrap { transform: translate(-50%, -50%) translate(85px, 117px) rotate(14deg); }
+  .tech-nest { transform: translate(-50%, -50%) translate(0, 145px) rotate(-12deg); }
+  .tech-mysql { transform: translate(-50%, -50%) translate(-85px, 117px) rotate(-8deg); }
+  .tech-figma { transform: translate(-50%, -50%) translate(-138px, 45px) rotate(-20deg); }
+  .tech-js { transform: translate(-50%, -50%) translate(-138px, -45px) rotate(-18deg); }
+  .tech-github { transform: translate(-50%, -50%) translate(-85px, -117px) rotate(-16deg); }
 }
