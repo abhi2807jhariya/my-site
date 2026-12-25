@@ -42,6 +42,18 @@
   grid-template-rows: 1fr;
   padding: 0;
 }
+@media (min-width: 761px) {
+  .hero-orbit .tech-html { transform: translate(-50%, -50%) translate(0, -175px) rotate(-8deg); }
+  .hero-orbit .tech-css { transform: translate(-50%, -50%) translate(103px, -142px) rotate(10deg); }
+  .hero-orbit .tech-next { transform: translate(-50%, -50%) translate(167px, -54px) rotate(13deg); }
+  .hero-orbit .tech-tailwind { transform: translate(-50%, -50%) translate(167px, 54px) rotate(18deg); }
+  .hero-orbit .tech-bootstrap { transform: translate(-50%, -50%) translate(103px, 142px) rotate(14deg); }
+  .hero-orbit .tech-nest { transform: translate(-50%, -50%) translate(0, 175px) rotate(-12deg); }
+  .hero-orbit .tech-mysql { transform: translate(-50%, -50%) translate(-103px, 142px) rotate(-8deg); }
+  .hero-orbit .tech-figma { transform: translate(-50%, -50%) translate(-167px, 54px) rotate(-20deg); }
+  .hero-orbit .tech-js { transform: translate(-50%, -50%) translate(-167px, -54px) rotate(-18deg); }
+  .hero-orbit .tech-github { transform: translate(-50%, -50%) translate(-103px, -142px) rotate(-16deg); }
+}
 @keyframes tech-orbit {
   to {
     transform: rotate(360deg);
