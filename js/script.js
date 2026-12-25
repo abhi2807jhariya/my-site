@@ -41,7 +41,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const message = String(data.get('message') || '').trim();
     const note = document.querySelector('#formNote');
     const submit = form.querySelector('button[type="submit"]');
-    if (submit) { submit.disabled = true; submit.classList.add('is-sending'); submit.setAttribute('aria-busy', 'true'); }
+    const submitMarkup = submit ? submit.innerHTML : '';
+    if (submit) {
+      submit.disabled = true;
+      submit.classList.add('is-sending');
+      submit.setAttribute('aria-busy', 'true');
+      submit.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i><span>Sending...</span>';
+    }
     if (note) note.textContent = 'Sending your message...';
     try {
       const response = await fetch('https://formsubmit.co/ajax/ajhariya097@gmail.com', {
@@ -55,7 +61,12 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (error) {
       if (note) note.textContent = 'Message send faild.please try again later.';
     } finally {
-      if (submit) { submit.disabled = false; submit.classList.remove('is-sending'); submit.removeAttribute('aria-busy'); }
+      if (submit) {
+        submit.disabled = false;
+        submit.classList.remove('is-sending');
+        submit.removeAttribute('aria-busy');
+        submit.innerHTML = submitMarkup;
+      }
     }
   });
   if (window.AOS) AOS.init({ duration: 600, easing: 'ease-out', once: true, offset: 70, disable: () => matchMedia('(prefers-reduced-motion: reduce)').matches });
